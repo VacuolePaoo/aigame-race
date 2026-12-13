@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+    <title>湾岸疾驰 · COAST RUSH</title>
+    <link rel="icon" type="image/svg+xml" href="art/icon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main id="app">
+      <section id="home" aria-label="主菜单">
+        <canvas id="cover" aria-hidden="true"></canvas>
+        <div id="hero"></div>
+        <div class="mast">
+          <button class="driverLicense" data-do="records">
+            <span data-icon="trophy"></span><b>车手档案</b><i></i><small></small>
+          </button>
+          <div class="tools">
+            <button data-do="help"><span data-icon="gamepad"></span><b>操作指南</b></button>
+            <button data-do="sound" title="音效" aria-label="音效"></button>
+            <button data-do="settings" title="设置" aria-label="设置" data-icon="settings"></button>
+            <button data-do="fullscreen" title="全屏" aria-label="全屏" data-icon="expand"></button>
+          </div>
+        </div>
+        <div id="launch">
+          <h1><img src="art/logo.svg" alt="COAST RUSH" /><span class="subtitle">湾岸疾驰</span></h1>
+          <div class="courseRibbon">
+            <button aria-label="上一条赛道" data-do="prev" data-icon="prev"></button>
+            <button class="courseTitle" data-do="events"><small></small><b></b><span></span></button>
+            <button aria-label="下一条赛道" data-do="next" data-icon="next"></button>
+          </div>
+          <div class="stagePips"></div>
+        </div>
+        <nav class="raceDock">
+          <button class="primaryGo" data-do="start">
+            <span data-icon="track"></span><strong>开始比赛</strong><span data-icon="go"></span>
+          </button>
+          <button data-do="events">
+            <span data-icon="road"></span>
+            <div><small>RACE SETUP</small><strong>赛事选择</strong></div>
+          </button>
+          <button data-do="garage">
+            <span data-icon="car"></span>
+            <div><small id="activeCar"></small><strong>我的车库</strong></div>
+          </button>
+          <button data-do="workshop">
+            <span data-icon="wrench"></span>
+            <div><small>PERFORMANCE</small><strong>性能改装</strong></div>
+          </button>
+        </nav>
+      </section>
+      <section id="race" hidden aria-label="竞速">
+        <canvas id="view"></canvas>
+        <div id="hud"></div>
+        <div id="cinema" hidden>
+          <div class="cineTop"><span>●　冲线回放</span><b></b></div>
+          <div class="cineBottom"><strong></strong><button data-do="skip">跳过回放　❯❯</button></div>
+        </div>
+      </section>
+      <div id="loading" hidden>
+        <div><i class="slashes"></i> 载入赛道 <b></b></div>
+      </div>
+      <dialog id="modal" aria-labelledby="panelTitle"></dialog>
+      <div id="toast" role="status"></div>
+    </main>
+    <script src="art/scenery.js"></script>
+    <script src="art/hero.js"></script>
+    <script src="js/icons.js"></script>
+    <script src="js/routes.js"></script>
+    <script src="js/engineering.js"></script>
+    <script src="js/racing.js"></script>
+    <script src="js/renderer.js"></script>
+    <script src="js/sound.js"></script>
+    <script src="js/workshop.js"></script>
+    <script src="js/panels.js"></script>
+    <script src="js/hud.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

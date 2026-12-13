@@ -1,0 +1,10 @@
+node_modules/
+docs/
+dist/
+tests/
+README.md
+TASKS.md
+scripts/gallery.cjs
+js/renderer.js
+*.log
+.env*

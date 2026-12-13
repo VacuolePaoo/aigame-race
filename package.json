@@ -1,0 +1,19 @@
+{
+  "name": "coast-rush",
+  "private": true,
+  "version": "3.0.0",
+  "description": "湾岸疾驰 · 原创街机赛车",
+  "scripts": {
+    "dev": "node scripts/serve.js",
+    "start": "node scripts/serve.js",
+    "test": "node --test tests/racing.test.js tests/engineering.test.js tests/scene.test.mjs",
+    "gallery": "npm run engine && node scripts/gallery.cjs",
+    "test:browser": "node tests/browser.cjs",
+    "build": "node scripts/compile.js && node scripts/pack.js",
+    "engine": "node scripts/compile.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "three": "0.180.0"
+  }
+}

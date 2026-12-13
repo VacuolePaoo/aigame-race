@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.jpg binary
+*.webp binary
+*.wav binary
+js/renderer.js linguist-generated=true -diff
+dist/Coast-Rush.html linguist-generated=true -diff
